@@ -1648,7 +1648,6 @@ transition:.3s;
 filter:none !important;
 
 }
-}
 
 
 .client-logo:hover img{
@@ -1958,18 +1957,6 @@ max-height:90px;
 
 object-fit:contain;
 
-.client-logo img{
-
-max-width:180px;
-
-max-height:90px;
-
-object-fit:contain;
-
-transition:.3s;
-
-}
-
 transition:.3s;
 
 }
@@ -1984,7 +1971,6 @@ transform:translateY(-8px);
 
 
 
-.client-logo:hover img{
 .client-logo{
 
 height:160px;
@@ -2010,9 +1996,6 @@ max-height:90px;
 object-fit:contain;
 
 filter:none !important;
-
-}
-
 
 }
 
